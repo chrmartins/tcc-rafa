@@ -1,0 +1,1356 @@
+         UNIVERSIDADE ESTÁCIO DE SÁ
+            MEDICINA VETERINÁRIA
+
+
+
+
+          RAFAELA DA SILVA SOARES
+
+
+
+
+LEISHMANIOSE VISCERAL CANINA: RELATO DE CASO
+
+
+
+
+           UNESA – Vargem Pequena
+                 JUNHO 2026
+          RAFAELA DA SILVA SOARES
+
+
+
+
+LEISHMANIOSE VISCERAL CANINA: RELATO DE CASO
+
+
+
+
+                     Trabalho de Conclusão de Curso em Medicina
+                     Veterinária apresentado à Universidade
+                     Estácio de Sá, sob orientação da Professora
+                     Margareth Balbi MV., MSc., como requisito à
+                     obtenção do título de Bacharel em Medicina
+                     Veterinária.
+
+
+
+
+           UNESA – Vargem Pequena
+                 JUNHO 2026
+           RAFAELA DA SILVA SOARES
+
+
+
+
+LEISHMANIOSE VISCERAL CANINA: RELATO DE CASO
+
+
+
+
+                        Trabalho de Conclusão de Curso em Medicina
+                        Veterinária apresentado à Universidade
+                        Estácio de Sá, sob orientação da Professora
+                        Margareth Balbi MV., MSc., como requisito à
+                        obtenção do título de Bacharel em Medicina
+                        Veterinária.
+
+                                        Aprovado em ___/___/2026
+
+
+
+              BANCA EXAMINADORA
+
+
+    _____________________________________
+         Profª. Margareth Balbi, MV., MSc.
+            Universidade Estácio de Sá
+
+
+    _____________________________________
+    Prof. Fernando Elísio Amaral Torres, MV., MSc.
+              Universidade Estácio de Sá
+
+    _____________________________________
+ Profª. Ana Paula Loureiro de Almeida, MV., MSc, PhD.
+              Universidade Estácio de Sá
+
+
+
+             UNESA – Vargem Pequena
+                    JUNHO 2026
+                                    RESUMO
+
+
+
+
+SOARES, RAFAELA DA SIVA. LEISHMANIOSE VISCERAL CANINA: RELATO DE
+CASO. 54p. Trabalho de conclusão de curso (Graduação em Medicina Veterinária)
+Universidade Estácio de Sá, Vargem Pequena, Rio de Janeiro/RJ.2026.
+
+
+
+A Leishmaniose Visceral canina é uma doença infecciosa de caráter zoonótico na
+Medicina Veterinária. Ela é causada pelo protozoário do gênero Leishmania infantum,
+o qual é transmitido pela fêmea do flebotomíneo durante o repasto sanguíneo, tanto
+em humanos, quanto em animais. A LVC é uma doença crônica e sistêmica, a qual
+pode acometer diversos sistemas do organismo do animal, portanto, seu diagnóstico
+é difícil, podendo passar desapercebido. O mesmo pode ser feito através de testes
+sorológicos (imunocromatografia), testes parasitológicos, e PCR (Reação em Cadeia
+da Polimerase). O objetivo do tratamento é o controle da carga parasitária e uma
+melhor qualidade de vida para o animal. O presente trabalho tem como objetivo
+contribuir para um maior conhecimento do tema, apresentando um relato de caso de
+uma cadela da raça labrador, diagnosticada com a Leishmaniose Visceral Canina,
+apresentando os sinais clínicos desenvolvidos na paciente, a conduta diagnóstica, o
+protocolo terapêutico, assim como a evolução do caso por um período de 4 anos.
+
+
+
+
+Palavras-chaves:
+
+Flebotomineos, doença, zoonose e controle.
+                                     ABSTRACT
+
+
+SOARES, RAFAELA DA SILVA. CANINE VISCERAL LEISHMANIASIS: CASE
+REPORT. 54p. Undergraduate thesis (Veterinary Medicine) Estácio de Sá University,
+Vargem Pequena, Rio de Janeiro/RJ. 2026.
+
+
+Canine visceral leishmaniasis is a zoonotic infectious disease in veterinary medicine.
+It is caused by the protozoan of the genus Leishmania infantum, which is transmitted
+by the female sandfly during blood feeding, both in humans and animals. CVL is a
+chronic and systemic disease, which can affect various systems of the animal's body;
+therefore, its diagnosis is difficult and may go unnoticed. Diagnosis can be made
+through serological tests (immunochromatography), parasitological tests, and PCR
+(Polymerase Chain Reaction). The goal of treatment is to control the parasite load and
+improve the animal's quality of life. This paper aims to contribute to a greater
+understanding of the subject by presenting a case report of a female Labrador
+Retriever diagnosed with Canine Visceral Leishmaniasis, detailing the clinical signs
+developed in the patient, the diagnostic approach, the therapeutic protocol, as well as
+the evolution of the case over a period of 4 years.
+
+
+
+
+Keywords: Phlebotomine sand flies, disease, zoonosis, control.
+                                                LISTA DE FIGURAS
+
+
+Figura 1. A) Forma promastigota da Leishmania infantum. B) Forma amastigota da
+Leishmania infantum (Freitas et al., 2022)....................................................................9
+
+Figura 2. Ciclo biológico da Leishmania spp. (Rosar., 2022).....................................11
+
+Figura 3. Classificação geral dos animais quanto à exposição, infecção e doença
+(Brasileish.,2025)........................................................................................................13
+
+Figura 4. Resposta imune e manifestações clínicas em cães infectados por
+Leishmania infantum (CFMV., 2020)...........................................................................14
+
+Figura 5. Testes para diagnóstico de LCan (Brasileish.,2018)....................................18
+
+Figura 6. Fármacos utilizados no tratamento da Leishmaniose (Brasileish.,2025).....19
+
+Figura 7. Estadiamento, diagnóstico, sinais clínicos, achados laboratoriais, tratamento
+e prognóstico em animais com LCan (Brasileish.,2025)..............................................20
+
+Figura 8. Acompanhamento de cães com LCan (Brasileish., 2025)...........................21
+
+Figura 9. Lesão labial (Arquivo pessoal., 2022)........................................................24
+
+Figura 10. Lesão no coxim do membro torácico direito (Arquivo pessoal.,2023)........25
+
+Figura 11. Edema nos jarretes dos membros torácicos (Arquivo pessoal.,2024).......26
+
+Figura 12. Imunoterapia personalizada utilizada na paciente (Arquivo pessoal.,
+2024)..........................................................................................................................26
+
+Figura 13. Recidiva da lesão no coxim do membro torácico direito (Arquivo pessoal.,
+2025)..........................................................................................................................28
+
+Figura 14. Recidiva da lesão labial (Arquivo pessoal., 2025)...................................28
+                                                      SUMÁRIO
+
+
+1 INTRODUÇÃO ..................................................................................................…… 7
+1.1 Epidemiologia .............................................................................................……. 8
+1.2 Etiologia .......................................................................................................……. 8
+1.3 Vetor ............................................................................................................…….. 9
+1.4 Reservatório ...............................................................................................…… 10
+1.5 Ciclo biológico e Patogenia .......................................................................…… 10
+1.6 Transmissão ...............................................................................................…… 12
+1.7 Manifestações clínicas ...............................................................................….. 12
+1.7.1 Dermatopatias...............................................................................................… 14
+1.7.2 Oftalmopatias................................................................................................… 15
+1.7.3 Nefropatias....................................................................................................… 15
+1.7.4 Ortopatias......................................................................................................… 15
+1.7.5 Hematopatias...............................................................................................…. 15
+1.7.6 Gastroenteropatias.......................................................................................…. 16
+1.7.7 Neuropatias...................................................................................................… 16
+1.7.8 Cardiopatias.................................................................................................…. 16
+1.8 Diagnóstico ................................................................................................…… 17
+1.9 Protocolos de tratamentos ..........................................................................… 18
+1.10 Prognóstico...............................................................................................…… 21
+1.11 Acompanhamento.....................................................................................…… 21
+1.12 Controle e prevenção ................................................................................….. 22
+2 METODOLOGIA...............................................................................................….. 22
+3 RELATO DE CASO............................................................................................…. 23
+4 DISCUSSÃO...................................................................................................…… 29
+5 CONSIDERAÇÕES FINAIS...............................................................................… 31
+AGRADECIMENTO.............................................................................................….. 32
+REFERÊNCIAS BIBLIOGRÁFICAS..........................................................................33
+APÊDICE..........................................................................................................…….. 37
+ANEXO.............................................................................................................…….. 41
+                                                                                      7
+
+
+
+1. INTRODUÇÃO
+
+
+
+         A Leishmaniose Visceral Canina (LVC) também conhecida como Calazar, é uma
+doença causada pelo protozoário Leishmania infantum, o qual possui um ciclo
+evolutivo heteróxeno, devido a sua necessidade de dois hospedeiros para completar
+seu ciclo, sendo um deles invertebrado e outro vertebrado (Freitas et al., 2022). Trata-
+se de uma doença infecciosa de caráter zoonótico, devido a sua transmissão entre
+animais e seres humanos. Essa transmissão ocorre durante o repasto sanguíneo
+realizado pelas fêmeas dos flebotomíneos do gênero Lutzomyia, conhecidos
+popularmente como “mosquito palha” (Gomes, 2024).
+         A Leishmaniose Visceral Canina caracteriza-se como uma enfermidade
+sistêmica e crônica, a qual pode ocorrer de forma sintomática e assintomática,
+portanto a resposta imunológica é de extrema importância para determinar o quadro
+clínico, que pode variar de animal para animal (Pimenta, 2022).
+         Para o estabelecimento de um diagnóstico, é necessário a realização de
+exames específicos, mesmo com ausência de sinais clínicos. Como teste de triagem,
+normalmente é realizado o Enzyme Linked Immunosorbent Assay (ELISA), já para
+confirmação, utiliza-se a Reação de Imunofluorescência Indireta (RIFI). Além desses
+testes, existe o Polymerase Chain Reaction (PCR), que é um teste molecular também
+utilizado no diagnóstico de Leishmania (Rosa; Vieira, 2024). Para o tratamento, são
+utilizados três tipos de medicamentos: o Leishmanicida (Miltefosina e Marbofloxacina),
+um Leishmaniostáico (Alopurinol) e um imunomodulador (Domperidona) (Freitas et al.,
+2022).
+         Por ser uma doença onde os sinais clínicos não são tão específicos e muitas
+das vezes o cão é assintomático, o diagnóstico acaba se tornando um desafio clínico.
+Por isso, é importante a realização de testes quando houver a mínima suspeita da
+doença, para que assim possa ser diagnosticado o maior número de animais possíveis
+e realizar o tratamento da maneira correta. Nesse contexto, o presente trabalho tem
+como objetivo principal disseminar conhecimento sobre esta doença e destacar sua
+importância, para que assim, os exames físicos e anamneses sejam feitos de forma
+mais cautelosa e para que quando diagnosticada, seja realizado um tratamento e
+acompanhamento corretamente, evitando assim recidivas e piora no quadro clínico.
+                                                                                 8
+
+
+
+1.1 EPIDEMIOLOGIA
+
+
+      A Leishmaniose Visceral Canina (LVC) é uma doença infecciosa de caráter
+zoonótico, classificada como uma antropozoonose, ou seja, enfermidade transmitida
+de animais para humanos (Abbiati et al., 2019), sendo considerada pela Organização
+Mundial de Saúde (OMS), como uma das doenças de maior impacto na saúde pública
+atualmente e uma das principais doenças negligenciadas do mundo, sendo assim,
+considerada de grande impacto mundial, podendo levar o animal ao óbito (Mergen;
+Souza, 2023; Costa, 2024).
+      Segundo dados do Ministério da Saúde, os casos de LVC em cães
+frequentemente antecedem os casos registrados em humanos, evidenciando a
+importância epidemiológica dos reservatórios caninos na manutenção da enfermidade
+(Gomes, 2024). Nesse contexto, a região Nordeste do Brasil destaca-se como a área
+de maior endemicidade da doença no país devido a fatores como a urbanização
+desordenada, o deslocamento humano acompanhado de animais domésticos e
+determinadas condições socioeconômicas e culturais que favorecem a adaptação dos
+flebotomíneos ao ambiente urbano, propagando assim a enfermidade (Carlini et al.,
+2023; Casteleti, 2025)
+      Grande parte dos estudos epidemiológicos relacionados à LVC baseia-se nas
+realizações de testes sorológicos. Entretanto, muitos cães infectados não são
+submetidos a exames diagnósticos, tendo em vista o elevado percentual de cães
+assintomáticos, podendo chegar a quase 80% da população infectada (Marcondes;
+Rossi, 2013). Traçando um perfil epidemiológico, podemos dizer que em sua maioria
+são jovens, podendo ser associado ao fato da imaturidade do sistema imunológico
+desses cães jovens (Santos et al., 2024).
+
+
+
+1.2 ETIOLOGIA
+
+
+      O agente etiológico da Leishmaniose Visceral Canina é o protozoário
+pertencente à ordem Kinetoplastida, família Trypanosomatidae, do gênero Leishmania
+spp. e da espécie L. infantum (Fernandes,2024). Além dessa espécie, infecções
+causadas pela L. amazonensis em cães têm sido relatadas com mais frequência no
+Brasil (Brasileish, 2025). Esse protozoário é um parasito intracelular obrigatório,
+                                                                                       9
+
+
+
+desenvolvendo-se em células do sistema fagocítico mononuclear dos hospedeiros
+vertebrados, onde a forma predominante do protozoário é a amastigota (Figura 1B),
+já nos vetores, os flebotomíneos, predomina-se a forma promastigota (Figura 1A)
+(Brasileish, 2018).
+
+
+           Figura 1. A) Forma promastigota da L. infantum. B) Forma amastigota da L.
+                                         infantum.
+
+
+
+
+                                  Fonte: Freitas et al.,2022
+
+
+1.3 VETOR
+
+      A transmissão da LVC se dá primariamente através da picada da fêmea
+hematófogas de flebotomíneos do gênero Lutzomyia e espécie Lu. longipalpis , a qual
+é uma das mais suscetíveis a infecção pelos protozoários da L. infantum, e
+considerado a principal espécie transmissora da L. infantum no Brasil (Gomes, 2024).
+Hoje em dia, além dessa espécie, foram identificados outros focos de outras espécies
+como vetores, sendo elas a Lutzomyia cruzi e a Migonemyia migonei, porém em
+formas secundárias de transmissão, como a venérea, transplacentária e por
+transfusão sanguínea. (Brasileish, 2025).
+      Esse vetor pode ser reconhecido popularmente pelo nome “mosquito-palha”,
+“asa dura”, “birigui” e outros. O “mosquito-palha” possui hábitos crepusculares e
+noturnos, se adaptam a diversas temperaturas, especialmente em altas temperaturas
+e umidade, o que coincide com a época na qual ocorrem os picos de casos de infecção
+pela doença (Fernandes, 2024).
+                                                                                   10
+
+
+
+1.4 RESERVATÓRIOS
+
+
+         Segundo o Programa de Controle de Leishmaniose do Ministério da Saúde,
+reservatórios são mamíferos não humanos capazes de infectar vetores por longos
+períodos de tempo (Leal-Lima et al., 2021). No Brasil, o cão é considerado o principal
+reservatório da Leishmania spp. em áreas urbanas, desempenhando um papel
+relevante na epidemiologia da doença devido a sua proximidade com o ambiente
+domiciliar quando comparado a animais silvestres (Borges et al., 2025). Por serem
+animais com o sistema imunológico mais suscetíveis à infecção, os parasitas acabam
+se multiplicando com maior facilidade, o que faz com que a carga parasitária na
+circulação deste animal aumente, favorecendo a transmissão do parasito aos vetores
+durante o repasto sanguíneo. (Fernandes, 2024).
+
+
+
+1.5 CICLO BIOLÓGICO E PATOGENIA
+
+
+         O ciclo biológico dos protozoários causadores da Leishmaniose (Figura 2) é
+considerado heteróxeno, necessitando de dois hospedeiros para completar seu ciclo,
+sendo um hospedeiro vertebrado e um invertebrado (Araújo et al., 2024; RIOS et al.,
+2022).
+         Ao ingerirem as formas amastigotas da Leishmania spp., as fêmeas dos
+flebotomíneos tornam-se infectadas, e em seu organismo os protozoários irão se
+transformar em promastigotas procíclicas e se alojar em seu sistema digestivo, onde
+durante um novo repasto sanguíneo serão inoculadas em um novo hospedeiro
+vertebrado (Motta et al., 2021). Ao serem inoculadas, durante o repasto sanguíneo no
+hospedeiro vertebrado, as formas promastigotas metacíclicas de Leishmania infantum
+transformam-se em amastigota, multiplicando-se até que fiquem circulantes na
+corrente sanguínea do animal, disseminando a infecção pelo organismo. Dessa forma,
+o animal infectado torna-se fonte de infecção para novos vetores durante a realização
+de repastos sanguíneos (Pimenta, 2022).
+         Após a inoculação do protozoário, o organismo do cão desencadeia um
+processo de defesa liberando inicialmente os neutrófilos, e após o contato desses com
+o patógeno, o organismo começa a recrutar novas células de defesa, os macrófagos,
+onde os patógenos serão fagocitados e diferenciados para sua forma amastigotas
+até que ocorra lise celular, ou seja, o rompimento desta célula, ficando assim,
+                                                                                11
+
+
+
+circulantes na corrente sanguínea e se disseminando para outros tecidos (Pimenta,
+2022). Estas formas amastigotas que estão livres passam a ser fagocitadas por novas
+células e se disseminam para órgãos como linfonodos, baço, fígado e medula óssea,
+estabelecendo assim uma infecção sistêmica (Azevedo, 2019).
+      A L. infantum, em sua maioria, desenvolve uma doença que apresenta um
+padrão evolutivo lento e crônico, podendo levar de três meses a anos em período de
+incubação (Conselho Federal de Medicina Veterinária, 2020). Para que ocorra o
+desenvolvimento dessa patogenia no organismo do animal, vai depender do estado
+que se encontra o sistema imunológico desse indivíduo e de sua resposta para
+combater o protozoário (Pimenta, 2022).
+
+
+
+
+                        Figura 2. Ciclo biológico da Leishmania spp.
+
+
+
+
+                                     Fonte: Rosar (2022).
+                                                                                   12
+
+
+
+1.6 TRANSMISSÃO
+
+
+      A principal via de transmissão da Leishmaniose Visceral Canina, tanto para
+seres humanos, quanto para animais, ocorre por meio da picada de fêmeas dos
+flebotomíneos hematófagos da espécie Lu. longipalpis infectadas com o protozoário
+da L.infantum (Lages, 2022). Entretanto, recentemente, novos estudos relatam a
+possibilidade da transmissão vertical (transplacentária) e venérea em cães, após
+identificação de protozoários em sua forma amastigota em órgãos genitais de machos
+e fêmeas (Melo Evangelista et al., 2022).
+      Outra forma de transmissão relatada é através da transfusão sanguínea,
+portanto, é importante que os cães doadores sejam testados para leishmaniose
+visceral canina antes de realizarem a doação, para que este tipo de transmissão não
+ocorra (Schneider et al.,2019).
+
+
+
+1.7 MANIFESTAÇÕES CLÍNICAS
+
+
+
+      A LVC é considerada uma doença sistêmica crônica, a qual pode atingir órgãos,
+tecidos e fluidos biológicos, manifestando sinais clínicos inespecíficos (Lima, 2017).
+Estes sinais podem variar de animal para animal, podendo afetar cada um deles de
+uma maneira distinta, apresentando assim, diferentes graus de severidade, pois se
+trata de uma doença que depende da resposta imunológica do animal (Figura 3)
+(Soares, 2023).
+      Entretanto, existem os cães assintomáticos, que mesmo sem apresentar
+sintomas, ainda sim podem servir como fonte de transmissão (Soares, 2023), sendo
+eles representados por 80% dos cães infectados (Oliveira, 2021). Já os animais mais
+suscetíveis podem apresentar sintomas relacionados aos diferentes sistemas como
+linfoadenomegalia generalizada, anemia, perda de peso, febre, diarréia, artropatias,
+depressão, letargia, epistaxe, vasculopatias, lesões cutâneas, renais, oftálmicas,
+digestivas, locomotoras e neurológicas (Marcondes; Rossi, 2013).
+                                                                                            13
+
+
+
+         Figura 3. Classificação geral dos animais quanto à exposição, infecção e doença.
+
+
+
+
+                                           Fonte: Brasileish (2025)
+
+
+
+         Segundo o Informe Técnico em saúde única da Secretaria de Estado de Saúde
+do governo do Mato Grosso do Sul, os cães, durante o período inicial da doença,
+podem apresentar sinais clínicos como fraqueza nas patas traseiras; perda de peso;
+diminuição e fraqueza dos músculos; fadiga e perda de apetite. Já durante o período
+final,    os   animais    começam      a    apresentar       onicogrifose;   linfoadenomegalia,
+esplenomegalia; alterações dermatológicas, principalmente em nariz, orelha e patas
+com alopecia, e ressecamento de pele; alterações oftalmológicas, apatia, diarréia e
+sangramento intestinal (Secretaria de Estado de Saúde do Mato Grosso do Sul, 2025).
+         Quando o animal apresenta uma maior quantidade de linfócitos TH1, ocorre em
+seu organismo uma resposta celular protetora (Figura 4), onde serão produzidas pelos
+macrófagos, citocinas indutoras de atividade anti-leishmania. Isso irá fazer com que o
+animal não apresente sinais clínicos, sendo assim, um animal assintomático. Já
+quando os linfócitos TH2 estão predominantes no organismo do animal, eles
+estimulam os linfócitos B produzirem anticorpos não protetores contra a infecção da
+leishmania, além de produzirem citocinas que favorecem a maior sobrevida do
+parasita no organismo, e isso faz com que o animal infectado apresente sinais clínicos
+da LVC (Conselho Federal de Medicina Veterinária; Conselho Regional de Medicina
+Veterinária do estado de São Paulo, 2020).
+                                                                                                     14
+
+
+
+      Figura 4. Resposta imune e manifestações clínicas em cães infectados por L. infantum
+
+
+
+
+      Fonte: Guia de bolso Leishmaniose Visceral (Conselho Federal de Medicina Veterinária, 2020).
+
+
+
+
+1.7.1 DERMATOPATIAS
+
+
+      Com relação às alterações cutâneas, a mais comum atualmente é a dermatite
+descamativa seca do tipo furfurácea, podendo estar localizadas em região periocular,
+narinas, pavilhão auricular e saliêcia óssea (Brasileish, 2025). Normalmente não são
+pruriginosas, podendo ou não estar associadas a alopecia. Essas lesões podem se
+originar em qualquer local do corpo do animal, como face, orelhas, membros ou
+tronco. Além disso, o animal também pode apresentar uma Dermatite ulcerativa em
+patas, orelhas, junções mucocutâneas e proeminências ósseas; Dermatites papulares
+e Dermatites nodulares. Além dessas lesões, podem manifestar outras lesões
+dermatológicas atípicas, como a despigmentação, hiperqueratose nos dígitos e nasal
+e erupções pustulares (Lima, 2017).
+                                                                                     15
+
+
+
+1.7.2 OFTALMOPATIAS
+
+
+      Outras alterações muito comuns nos animais infectados, são as alterações
+oftálmicas, que normalmente são conjuntivite de repetição, ceratoconjuntivite seca ou
+comum, uveíte e endoftalmite (CFMV., 2020). Além dessas oftalmopatias, podemos
+ter alguns quadros mais graves, como ceratites granulomatosas e glaucoma podendo
+levar a perda do globo ocular (Brasileish, 2025).
+
+
+1.7.3 NEFROPATIAS
+
+
+      A doença renal, é uma das manifestações clínicas que pode progredir e agravar
+o quadro do animal, podendo evoluir de uma proteinúria leve para uma doença renal
+em estágio terminal. Na maioria dos casos, são estas patologias renais que agravam
+o quadro de um animal com Leishmaniose visceral canina. Além disso podem
+apresentar uma glomerulonefrite secundária a alta carga parasitária (Rosar, 2022).
+
+
+1.7.4 ORTOPATIA
+
+
+      Lesões em estruturas do sistema locomotor também são muito comuns nos
+cães sintomáticos a doença devido ao acúmulo de imunocomplexos e de reações
+inflamatórias causadas pela própria Leishmania spp., onde a principal delas é a
+poliartrite, podendo ser subclassificadas em erosivas e não erosivas. Além disso, é
+possível notar o surgimento de outros tipos lesões em articulações e ossos, como
+lesões simétricas e bilaterais relacionadas a claudicação intermitente (Araújo; Santos,
+2023). A musculatura do animal pode ser acometida pelo parasito, causando
+inflamações, atrofias, principalmente no músculo temporal e mastigatório, além de
+causar caquexia. Essas alterações acabam afetando a mobilidade do animal, muitas
+das vezes fazendo com que o mesmo não consiga mais andar (Brasileish, 2025).
+
+
+1.7.5. HEMATOPATIAS
+
+
+      As alterações hematológicas são vistas com muita frequência nos casos de
+Leishmaniose, podendo levar a uma diminuição nas contagens de células sanguíneas,
+sendo elas: hemácias (causando anemia), leucócitos (causando leucopenia) e
+                                                                                 16
+
+
+
+plaquetas (causando trombocitopenia), onde muitas das vezes acabam aumentando
+a gravidade dessa doença (Moreira, 2012). Estudos relatam que os cães que estão
+infectados com a L. infantum normalmente apresentam uma anemia normocítica
+normocrômica, relacionada ao quadro infeccioso crônico que leva a uma depressão
+da medula óssea (Melo Evangelista et al., 2022) ou uma anemia hemolítica
+imunomediada (Brasileish, 2025).
+
+
+1.7.6 GASTROENTEROPATIAS
+
+
+       O estômago, duodeno, jejuno, íleo e cólon são estruturas do sistema
+gastrointestinal que podem ser afetadas pela infecção causada pelo parasita causador
+da Leishmaniose. Essas estruturas ao serem afetadas, acabam gerando alterações
+como colite ulcerativa, quadros de diarreia crônica, podendo muitas das vezes serem
+hemorrágicas (Figueiredo, 2013).
+
+
+1.7.7 NEUROPATIAS
+
+
+       Segundo estudos, a Leishmania consegue chegar ao Sistema Nervoso Central
+(SNC) pois possui a capacidade de atravessar a barreira hematoencefálica,
+conseguindo assim se disseminar pelo líquido cefalorraquidiano, fazendo com que
+desenvolva alterações nesse sistema, como convulsões, paresias e paralisias ou
+ataxia (Silva et al., 2020).
+
+
+1.7.8 CARDIOPATIAS
+
+
+       Como sinais cardiológicos mais frequentes em animais infectados pela LCan,
+o animal pode apresentar miocardite, vasculite e necrose podendo ainda serem
+acompanhados por uma inflamação que afeta as fibras do miocárdio, levando a sua
+degeneração (Brasileish, 2025).
+                                                                                    17
+
+
+
+1.8 DIAGNÓSTICO
+
+
+         Devido a sua sintomatologia inespecífica, a Leishmaniose visceral canina é
+uma doença de difícil diagnóstico, principalmente pelo fato de ser uma doença que
+depende da resposta imunológica do animal para apresentar sinais clínicos, podendo
+muitas das vezes serem assintomáticos (Contreras et al., 2019).
+         Segundo as diretrizes para o diagnóstico de Leishmaniose Visceral canina feita
+pelo Brasileish, as principais formas de diagnóstico são testes sorológicos, através da
+Reação imunofluorescência indireta (RIFI), Ensaio imunoenzimático (ELISA) e testes
+imunocromatográficos (testes rápidos); testes parasitológicos, realizados através de
+citologia, histologia e cultura; e testes moleculares, o PCR, podendo ser quantitativo
+ou qualitativo (Figura 5) (Brasileish, 2018).
+         Os exames sorológicos disponíveis, ELISA e RIFI, são utilizados para pesquisa
+de anticorpos anti-Leishmania (imunoglobulina G - IgG); o exame parasitológico busca
+os protozoários da Leishmania spp. em materiais como fluidos e tecidos
+corporais, onde podem ser feitas punções de locais como: medula óssea , linfonodos,
+baço e pele; já o teste molecular, o PCR, ele encontra e amplifica um fragmento do
+DNA (ácido desoxirribonucleico) específico do parasito, podendo ser feito de forma
+quantitativa ou qualitativa. Os cães que apresentam sinais clínicos associados a LVC
+durante uma consulta de rotina, devem ser submetidos aos testes sorológicos de
+triagem e caso o animal seja positivo, deve ser encaminhado ao teste parasitológico
+ou molecular para confirmação de diagnóstico (Conselho Federal de Medicina
+Veterinária; Conselho Regional de Medicina Veterinária do estado de São Paulo,
+2020).
+         De acordo com o Ministério da Saúde, para uma melhor avaliação da
+soroprevalência, é recomendado a realização do exame laboratorial imunoenzimático
+(ELISA), para triagem e a imunofluorescência indireta (RIFI), para confirmação dos
+cães reagentes no teste ELISA (Vieira; Figueiredo., 2021).
+                                                                                  18
+
+
+
+
+                          Figura 5. Testes para diagnóstico de LCan.
+
+
+
+
+                                 Fonte: Brasileish (2018).
+
+
+
+
+1.9 PROTOCOLOS DE TRATAMENTO
+
+
+
+      Em 2008, no Brasil, foi publicado uma portaria interministerial n° 1.426 do
+Ministério da Saúde e da Agricultura, Pecuária e Abastecimento (MAPA), a qual
+proibia o uso de medicamentos humanos e não registrados pelo MAPA para o
+tratamento da LVC em cães infectados ou doentes (Freitas et al., 2022).
+       Atualmente, no Brasil existe apenas dois medicamentos regulamentados e
+autorizados pelo Ministério da Saúde para o tratamento da Leishmaniose em cães
+(tabela 2), o Milteforan®, com seu composto ativo formado pela Miltefosina (Pimenta.,
+2022) e o Marbox Leish®, com composto ativo composto pela marbofloxacina
+(Brasileish, 2025).
+                                                                                   19
+
+
+
+      O Alopurinol é um medicamento com ação leishmaniostática, atua impedindo a
+replicação do protozoário no organismo do animal infectado. É um medicamento de
+baixa toxicidade, podendo ou não ser associado com outras medicações, porém,
+quando associados potencializam a eficácia do tratamento (Gomes, 2024). Mesmo
+sendo um excelente medicamento no tratamento da LCan, que ajuda a manter a carga
+parasitária em baixos níveis, pode acabar levando a formação de urólitos de xantina
+(Figura 6), levando a possíveis calcificações renais e consequentemente a lesões
+renais graves e perda do órgão (Brasileish, 2025).
+      O Milteforan®, possui ação leishmanicida, onde atua inibindo a biossíntese do
+receptor glicosilfosfatidilinositol, molécula de grande importância para sobrevivência
+da Leishamania spp. dentro da célula, fazendo com que diminua a carga parasitária
+(Conselho Federal de Medicina Veterinária; Conselho Regional de Medicina
+Veterinária do estado de São Paulo, 2020).
+      Outro medicamento utilizado é a Marbofloxacina, fluroquinolona de terceira
+geração, que tem mostrado sua eficácia quando se trata de sua ação leishmanicida,
+atuando nas formas amastigotas das Leishmanias presentes no organismo do animal
+(Artacho, 2009).
+      Além desses medicamentos com ação leishmaniostática e leishmanicída, pode
+ser feito o uso de imunomoduladores como a Domperidona, que auxilia na diminuição
+dos sinais clínicos e aumento da imunidade do animal (Figura 7)(Gomes, 2024).
+
+
+                   Figura 6. Fármacos utilizados no tratamento da Leishmaniose
+
+
+
+
+                                   Fonte: Brasileish (2025)
+                                                                                            20
+
+
+
+Figura 7. Estadiamento, diagnóstico, sinais clínicos, achados laboratoriais, tratamento e
+                          prognóstico em animais com LCan.
+
+
+
+
+                                     Fonte: Brasileish (2025)
+                                                                                 21
+
+
+
+1.10 PROGNÓSTICO
+
+
+
+      “A LVC é classificada como uma doença com prognóstico reservado devido à
+ausência de cura e a complexidade nos diagnósticos. Em alguns casos, a gravidade
+da condição do animal pode levar em consideração da eutanásia como uma medida
+Necessária (Rosa; Vieira, 2024)”
+
+
+
+1.11. ACOMPANHAMENTO
+
+      O acompanhamento do estado clínico do animal com LVC deve ser feito
+periodicamente (Figura 8), monitorando através de novos PCR se a carga parasitaria
+no organismo do animal reduziu, se manteve ou aumentou, para que assim, o
+veterinário responsável avalie a eficácia do tratamento e se há necessidade de novos
+ciclos medicamentosos. Além disso, é importante a realização de exames laboratoriais
+e de imagem para avaliação dos sistemas que foram ou podem vir a ser afetados pela
+doença (Brasileish, 2025).
+
+                       Figura 8. Acompanhamento de cães com LCan.
+
+
+
+
+                                   Fonte: Brasileish (2025).
+                                                                                      22
+
+
+
+1.12 CONTROLE E PREVENÇÃO
+
+          A principal forma de prevenção contra o vetor, o flebotomíneo, são os
+inseticidas tópicos com ação repelente contra este vetor, podendo ser em forma de
+pipetas, spray e coleiras. Já com relação a transmissão através da transfusão
+sanguínea, venérea e transplacentária, é importante testar todos os animais
+envolvidos em programa de doação de sangue e reprodução, evitando que cães
+infectados participem (Brasileish., 2018).
+
+
+2. METODOLOGIA
+
+
+          O presente trabalho tem como base um estudo elaborado a partir de um relato
+de caso. Para a confecção desse estudo, realizou-se uma busca literária ampla,
+utilizando as seguintes bases de dados: PubMed, Google Acadêmico, Biblioteca
+Digital     e   livros   acadêmicos,   pesquisando   as   seguintes   palavras   chaves:
+“Leishmaniose”, “Leishmaniose visceral canina”, “diagnósticos”, “tratamento”, “punção
+de medula”, “medicamentos”, etc.
+          Após a consulta acadêmica, foi realizada ampla leitura e análise crítica dos
+dados, associados a uma revisão de literatura sobre o tema. Os elementos
+necessários para a escrita do trabalho foram coletados e escritos segundo normas da
+ABNT.
+          A pesquisa foi feita a partir de um relato de caso, de uma cadela, fêmea,
+diagnosticada com Leishmaniose visceral canina, onde após o tratamento a carga
+parasitária na medula foi negativada.
+          O tutor do paciente e o veterinário responsável autorizaram a utilização dos
+dados para a elaboração do Trabalho de Conclusão de Curso em Medicina Veterinária,
+conforme registrado no Termo de Consentimento Livre e Esclarecido.
+          Neste trabalho, será abordado através dos exames laboratoriais realizados pela
+paciente, histórico, anamnese e acompanhamento, as principais alterações
+visualizadas em animais que apresentam a leishmaniose visceral canina e realizar
+comparativos com a literatura pré-existente, abordando possíveis alternativas
+terapêuticas a fim de gerar valor e contribuindo para a compreensão clínica e científica
+da doença, bem como para a melhoria no diagnóstico e manejo dos pacientes
+afetados.
+                                                                                  23
+
+
+
+
+3. RELATO DE CASO
+
+
+No dia 30 de dezembro de 2020, a cadela da raça labrador, deu entrada na clínica
+Veterinária no Rio de Janeiro com a tutora relatando ter dado positivo no teste
+imunocromatográfico (Alere Leishmaniose Ac) da prefeitura para Leishmaniose. A
+cadela não apresentava nenhuma sintomatologia clínica, se encontrava assintomática
+para a doença. No mesmo dia foi realizada uma coleta de sangue para a realização
+de um hemograma e bioquímica para check up.
+
+O resultado do hemograma (anexo 1) apresentou uma monocitopenia com o valor dos
+monócitos em 107 uL (referência: 150 - 1350uL) e uma hiperproteinemia com o valor
+da proteína plasmática em 10,0 g/dl (referência: 5,8 – 8,0 g/dl). Já o resultado da
+bioquímica (uréia e creatinina) não apresentou alterações.
+
+Após o resultado dos exames de hemograma e bioquímica, foi iniciado o tratamento
+para leishmaniose mesmo sem o PCR quantitativo de leishmania. Foi prescrito
+Miltefosina (Milteforan®) em dose de 2mg/kg, SID (uma vez ao dia) por 28 dias;
+Alopurinol em dose de 15 mg/kg, BID (duas vezes ao dia, de 12 em 12 horas) por 6
+meses; e Domperidona em dose de 1mg/kg, por 30 dias BID, e foi recomendado o uso
+de coleira repelente.
+
+Um mês depois a paciente iniciou as aplicações semestrais (a cada seis meses) de
+dose dupla da vacina Leishtec® utilizada na época para Leishmaniose.
+
+Durante o ano de 2021 e 2022 a paciente retornou a clínica apenas para aplicações
+semestrais da vacina para Leishmaniose e um caso isolado de otite.
+
+No dia 28 de novembro de 2022, cerca de dois anos após o diagnóstico, a paciente
+retornou a clínica apresentando lesões descamativas na face interna dos membros
+posteriores e apresentou uma lesão labial pequena (figura 9). Foi prescrito novamente
+a Miltefosina (Milteforan®) em dose de 2mg/kg, SID por 28 dias e Alopurinol 15mg/kg,
+BID por 6 meses, mesmo sem a realização de PCR quantitativo de Leishmania.
+
+Dia 28 de janeiro de 2023, dois meses depois da última consulta, foi aplicada a dose
+dupla semestral da vacina Leishtec® para Leishmaniose na paciente.
+                                                                                    24
+
+
+
+                                 Figura 9. Lesão labial
+
+
+
+
+                               Fonte: Arquivo pessoal (2022).
+
+Dia 06 de junho de 2023 a tutora levou a paciente em uma clínica popular, onde foram
+realizados novos exames entre eles: hemograma, bioquímica, radiografia abdominal
+e ultrassonografia abdominal e pélvica.
+
+No laudo do hemograma (anexo 3) a paciente não apresentou alterações no
+eritrograma e nem no leucograma, obtendo resultados normais. Na bioquímica (ALT,
+creatinina, ureia, fosfatase alcalina e albumina) (anexo 4) apresentou um aumento de
+ALT (alanina aminotransferase) com valor de 121,8 U/L (referência: 10,0 – 80,0) e
+aumento de Fosfatase alcalina com valor de 256,7 U/L (referência: 20,0 – 155,0).
+
+No laudo da radiografia abdominal (anexo 5) apresentou resultados normais e no
+laudo ultrassonográfico abdominal (anexo 6) apresentou algumas alterações no
+fígado, apresentando ecogenicidade diminuída, sugerindo um processo inflamatório;
+no estômago apresentou espessamento de parede (medindo 0,63cm) sugerindo uma
+gastrite e apresentou conteúdo gasoso.
+
+No dia 26 de agosto de 2023, a tutora retornou a clínica relatando que a paciente teria
+feito uma lesão no coxim. Ao exame físico foi notado que a lesão era no coxim do
+membro torácico direito (figura 10) e a paciente não demonstrou sinais de dor no local
+da lesão.
+                                                                                       25
+
+
+
+                  Figura 10. Lesão no coxim do membro torácico direito.
+
+
+
+
+                                Fonte: Arquivo pessoal (2023).
+
+
+
+
+Dia 8 de maio de 2024, a tutora retornou a clínica com a paciente para a aplicação
+das vacinas anuais. Durante o exame físico, notou-se uma otite externa no ouvido
+esquerdo e foi prescrito 1 ml em cada ouvido, SID, por 7 dias de Easotic ®, suspensão
+otológica para cães composta por aceponato de hidrocortisona, sulfato de gentamicina
+e nitrato de miconazol.
+
+Além da otite, foi observado um edema articular nos dois jarretes (figura 11), portanto,
+durante a consulta foi realizado a coleta por PAAF (Punção aspirativa por agulha fina)
+do material do edema dos dois membros e encaminhado o material para análise
+citológica. O laudo citopatológico (anexo 7) revelou uma artropatia inflamatória,
+provável artrite infecciosa, processo inflamatório neutrofílico associado à provável
+fibroplasia, podendo ser associada a infecção causada pela Leishmaniose.
+
+No mesmo dia foi coletado amostra de sangue para hemograma e bioquímica (uréia,
+creatinina, ALT, fosfatase alcalina, glicose, proteínas totais, albumina e globulina) para
+um novo check up.
+
+No laudo do hemograma (anexo 8) foram encontrados agregados plaquetários e uma
+hiperproteinemia com valor de 9,0g/dL (referência: 5,8 – 8,0g/dL), já no laudo da
+bioquímica (anexo 9), apresentou alterações nas taxas de ALT com valor de 219,5 U/L
+(referência: 10 – 88 U/L), fosfatase alcalina em 207,4 U/L (referência: 10 – 92 U/L) é
+proteínas totais em 7,8 g/dL (referência: 5,4 – 7,1 g/dL).
+                                                                                 26
+
+
+
+                        Figura 11. Edema nos jarretes dianteiros.
+
+
+
+
+                               Fonte: Arquivo pessoal (2024).
+
+
+
+
+Além dos exames, foi sugerido a imunoterapia personalizada da Devax® (figura 12),
+feita por encomenda e atua como uma terapia adjuvante personalizada contra o
+parasito auxiliando no controle clínico da doença.
+
+Foi prescrito Silimarina como hepatoprotetor e iniciado o tratamento com 2 mg/kg de
+marbofloxacina 2mg/kg como leishmanicida, SID por 28 dias.
+
+               Figura 12. Imunoterapia personalizada utilizada na paciente.
+
+
+
+
+                                Fonte: Arquivo pessoal (2024)
+
+No dia 1 de junho de 2024, a paciente retornou a clínica e estava em uso da
+Marbofloxacina e da silimarina. No mesmo dia foi aplicado a primeira dose da
+imunoterapia da Devax®.
+
+A paciente retornou dia 10 de junho de 2024 para revisão, após 28 dias da prescrição
+da marbofloxacina. A lesão no coxim permaneceu sem cicatrização, manteve o edema
+                                                                                     27
+
+
+
+nas articulações dos membros anteriores e permaneceu a pequena lesão no lábio.
+Além disso foi aplicada a segunda dose da imunoterapia da Devax® para
+leishmaniose.
+
+Dia 24 de julho de 2024 foi aplicada a terceira dose da imunoterapia da Devax® para
+leishmaniose.
+
+Dia 17 de agosto de 2024 foi realizada a aplicação da quarta dose da imunoterapia da
+Devax® para leishmaniose.
+
+Dia 04 de novembro 2024, a tutora retornou a clínica com a cadela relatando que a
+paciente perdeu peso (3 kg) de agosto até a presente consulta, voltou a apresentar as
+lesões no coxim e no lábio.
+
+Durante a consulta foi sugerido a realização do protocolo completo de tratamento para
+a Leishmaniose. Foi pedido que a paciente realizasse o PCR RT quantitativo de
+medula óssea, dependendo do resultado, iniciar novo ciclo com Milteforan e depois
+repetir o PCR quantitativo para avaliar a eficácia do tratamento.
+
+Também foi coletado sangue para realização de hemograma (anexo 10) e bioquímica
+(anexo 11). No hemograma notou-se uma hiperproteinemia com valor de 9,0 g/dL
+(referência: 5,8 – 8,0 g/dL), já na bioquímica notou-se aumento da ALT em 244,1 UI/L
+(referência: 10 – 88 UI/L), aumento da fosfatase alcalina em 271,9 UI/L (referência: 10
+– 92 UI/L), proteínas totais em 8,1g/dL (referência: 5,4 – 7,1 g/dL), globulina 5,2 g/dL
+(referência: 2,7 – 4,4 g/dL).
+
+A tutora concordou com a realização da punção de medula óssea para a realização
+do Real Time PCR quantitativo de Leishmania infantum e o procedimento foi marcado
+para o dia 07 de novembro de 2024.
+
+No dia 07 de novembro foi realizado o PCR quantitativo de Leishmania infantum da
+medula óssea da paciente (anexo 12) e o valor encontrado de cópias de DNA do
+patógeno/ UL foi de 920.431. Foi iniciado o tratamento com Milteforan® (miltefosina)
+2 mg/kg SID por 28 dias.
+
+Dia 19 de dezembro de 2024 a paciente retornou a clínica após 28 dias de tratamento
+com Milteforan para realizar nova punção de medula para realização do PCR
+quantitativo pós-tratamento (anexo 13). O resultado do segundo PCR quantitativo
+após o tratamento não detectou carga parasitária na medula óssea da paciente.
+                                                                                  28
+
+
+
+Um ano depois, dia 09 de dezembro de 2025, sem recidiva da leishmaniose até então,
+tutora relata que a lesão do coxim do membro torácico direito (figura 13) e no lábio
+voltaram (figura 14). Foi coletado sangue para um novo check up. Foi prescrito
+10mg/kg de Alopurinol, BID por 6 meses.
+
+O Resultado do hemograma (anexo14) revelou uma anisocitose discreta (variação no
+tamanho das células), uma monocitopenia de 1%/90 (referência: 150 – 1.350),
+agregados plaquetarios e hiperproteinemia de 9,8g/dL (referência: 5,8 – 8,0g/dL) e
+bioquímica (anexo 15) com aumento de ALT 273,7 UI/L (referência: 10 – 88), aumento
+de fosfatase alcalina 390,9 UI/L (referência: 10 – 92), proteínas totais 7,6 g/dL
+(referência: 5,4 – 7,1 g/dL), sinais característicos de alterações hepáticas.
+
+Após esta data, a paciente não realizou mais nenhum PCR e nem exames de rotina
+na clínica.
+
+              Figura 13. Recidiva da lesão no coxim do membro torácico direito.
+
+
+
+
+                                  Fonte: Arquivo pessoal (2025)
+
+                             Figura 14. Recidiva da lesão labial.
+
+
+
+
+                                  Fonte: Arquivo pessoal (2025)
+                                                                                   29
+
+
+
+4. DISCUSSÃO
+
+
+
+Inicialmente, a paciente apresentou resultado positivo no teste imunocromatográfico
+para Leishmaniose Visceral Canina, o que corrobora com as diretrizes de diagnósticos
+citadas pelo CFMV/CRMV-SP (2020) que, no entanto, devem ser seguidas de exames
+confirmatório, como o PCR ou testes parasitológicos. Entretanto, inicialmente, no caso
+da paciente, não ocorreu a realização do teste molecular confirmatório antes da
+realização do tratamento, o que diverge da literatura abordada por Vieira., Figueiredo
+(2021).
+
+Apesar do resultado positivo no teste imunocromatográfico, a paciente não
+apresentava sinais clínicos da doença, podendo ser considerada assintomática.
+Soares (2023) e Oliveira et al. (2021) descrevem que parte dos cães infectados podem
+permanecer assintomáticos por um longo período de tempo. Entretanto, esses
+animais, mesmo assintomáticos, podem atuar como reservatórios da doença e fonte
+de infecção para vetores, justificando a indicação do uso de medidas preventivas,
+como a coleira repelente (Brasileish.,2018), medida essa que passou a ser adotada
+pela paciente após o diagnóstico.
+
+Nos exames laboratoriais realizados inicialmente, foi notada uma monocitopenia,
+alterações hematológicas frequentemente relatada em casos de animais infectados
+por Leishmania.spp (Moreira.,2012). Segundo o Brasileish (2025), além dos exames
+laboratoriais, devem ser realizados PCR quantitativo pré e pós-tratamento para que a
+eficácia do tratamento seja avaliada e seja analisada a necessidade de novos ciclos
+de medicamentos. Entretanto, a paciente deu início ao tratamento apenas com o
+positivo do teste imunocromatográfico e os exames laboratoriais, o que diverge da
+literatura apresentada.
+
+O protocolo terapêutico instituído para a paciente, constituiu na utilização de
+Miltefosina (2mg/kg, SID por 28dias), Alopurinol (15mg/Kg, BID, por 6 meses) e
+Domperidona (1mg/kg, SID por 30 dias), que são medicamentos leishmanicidas,
+leishmaniostático e imunomodulador, respectivamente. O protocolo utilizado
+corrobora com a abordagem terapêutica citada por Pimenta (2022) e Gomes (2024).
+Além disso, a paciente deu início ao protocolo de aplicação semestral de dose dupla
+da vacina para Leishmaniose (Leishtec®), vacina utilizada na época (2020), que em
+                                                                                   30
+
+
+
+2023 teve sua autorização suspensa pelo MAPA por apresentar baixa eficácia
+(Silva.,2025).
+
+Outro aspecto observado foi a ausência de acompanhamento periódico da doença
+através de exames laboratoriais (hemograma, bioquímica – renal e hepática), PCR
+quantitativo e ultrassonografia a cada 3-6 meses, que segundo o Brasileish (2025),
+em animais infectados sadios, esse acompanhamento é necessário para o
+monitoramento da carga parasitária e avaliação do estado clínico do paciente.
+Portanto, com a evolução clínica, a paciente começou a apresentar alterações
+dermatológicas como lesão labial, lesões descamativas no interior dos membros
+posteriores e lesão ulcerativa no coxim, sinais que corroboram com os sinais
+característicos da doença segundo Lima (2017). A recidiva desses sinais clínicos ao
+longo dos anos reforça o caráter crônico da Leishmaniose (Pimenta., 2022).
+
+Além das alterações cutâneas, exames laboratoriais realizados posteriormente,
+demonstraram um aumento persistente das enzimas hepáticas ALT e fosfatase
+alcalina, associadas a alterações ultrassonográficas sugestivas de processo
+inflamatório hepático, que segundo Azevedo (2019), pode ocorrer devido ao processo
+de fagocitose das formas amastigotas da Leishmania spp. por células hepáticas
+(hepatócitos) estabelecendo assim, um processo inflamatório no órgão.
+
+Posteriormente, a paciente apresentou edema articular bilateral nos jarretes, que após
+exames, foi associado a uma artropatia inflamatória e provável artrite infecciosa.
+Araújo e Santos (2023) relatam que o sistema locomotor pode ser afetado devido ao
+acúmulo de imunocomplexos e de reações inflamatórias causadas pela Leishmania
+spp., sendo a artrite infecciosa apresentada pela paciente, uma delas.
+
+Diante da persistência dos sinais clínicos e de novas recidivas, a marbofloxacina
+(2mg/kg, SID por 28 dias) foi incluída no protocolo de tratamento devido a sua ação
+leishmanicida. Medicamento esse, que passou a ser regulamentado e autorizado pelo
+Ministério da Saúde para o tratamento da leishmaniose (Brasileish.,2025). Como
+complemento terapêutico foi sugerido o tratamento com a imunoterapia personalizada
+da Devax® para leishmaniose. De acordo com a literatura, essa terapia contribui para
+a manutenção clínica e laboratorial, que quando associadas aos tratamentos
+convencionais, pode ser potencializada (Figueiredo; Joffily.,2025).
+                                                                                  31
+
+
+
+Após diversas recidivas e ciclos medicamentosos sem eficácia comprovada, a
+paciente realizou o PCR RT quantitativo de medula óssea, considerado exame de alta
+sensibilidade para diagnóstico e acompanhamento da Leishmaniose (CFMV/CRMV-
+SP., 2020). O resultado indicou elevada carga parasitária demonstrando, que apesar
+dos tratamentos anteriores, a paciente apresentava persistência de carga parasitária.
+Foi iniciado um novo ciclo de tratamento com Miltefosina e após término do ciclo foi
+realizado novo PCR RT quantitativo, evidenciando uma resposta satisfatória ao
+tratamento realizado, o que corrobora com Brasileish (2025).
+
+
+
+5. CONSIDERAÇÕES FINAIS
+
+
+
+      O diagnóstico de leishmaniose Visceral Canina ainda é considerado um grande
+desafio na prática clínica veterinária devido a sua sintomatologia inespecífica, pois
+muitas das vezes seus sintomas podem ser confundidos com diversas doenças.
+Portanto, muitos animais acabam permanecendo como fonte de infeção para vetores,
+sem a proteção repelente adequada devido à falta de diagnóstico e muitas das vezes
+falta de conhecimento sobre a doença. A eficácia do tratamento de animais positivos,
+se deve principalmente a realização de um acompanhamento pré e pós-tratamento do
+paciente, para que assim sejam observados sinais de recidivas e possa ser
+acompanhado a eficácia do tratamento realizado. Compreende-se que seu tratamento
+possui um custo elevado e muitos tutores acabam por optar pela realização da
+eutanásia.
+                                                                                 32
+
+
+
+AGRADECIMENTOS
+
+
+
+Agradeço, primeiramente, aos meus pais, Ana Carolina e Christian, por todo amor,
+dedicação, incentivo e esforço ao longo da minha vida e, especialmente, durante a
+minha graduação. Nada disso seria possível sem o apoio incondicional de vocês, que
+sempre acreditaram em mim e me deram forças para seguir em frente. Esta conquista
+foi graças a vocês, que foram fundamentais para que eu pudesse concretizar o
+encerramento deste ciclo.
+Aos meus familiares e amigos, agradeço pela compreensão nos momentos de
+ausência, pelo carinho, apoio e pelas palavras de incentivo que me motivaram a
+continuar, mesmo diante das dificuldades e desafios encontrados ao longo dessa
+trajetória.
+Aos amigos que tive a felicidade de conhecer durante a graduação, meu sincero
+agradecimento pela parceria, companheirismo e por todos os momentos
+compartilhados. Levarei cada um de vocês comigo para a vida, com muito carinho e
+gratidão.
+À minha orientadora, Prof.ª Margareth Balbi, expresso minha profunda gratidão pela
+paciência, dedicação, orientação e incentivo ao longo de todo o desenvolvimento
+deste trabalho. Seus ensinamentos e apoio foram essenciais para a conclusão desta
+etapa.
+Agradeço também a todos os professores que fizeram parte da minha formação
+acadêmica, por compartilharem seus conhecimentos, experiências e contribuírem de
+maneira significativa para meu crescimento profissional e pessoal.
+À Dra. Fernanda Fampa, agradeço a oportunidade de realizar estágio em sua clínica
+durante a graduação, bem como por todos os ensinamentos, experiências e
+conhecimentos transmitidos, que foram fundamentais para minha formação na área
+da Medicina Veterinária.
+Por fim, dedico um agradecimento especial aos maiores responsáveis pela escolha
+da minha profissão: meus amores de quatro patas, Zeus e Luna. Vocês despertaram
+em mim o amor pelos animais e foram a inspiração para seguir o caminho da Medicina
+Veterinária.
+A todos que, de alguma forma, contribuíram para minha trajetória acadêmica e para a
+realização deste trabalho, o meu mais sincero muito obrigada.
+                                                                                     33
+
+
+
+
+                        REFERÊNCIAS BIBLIOGRÁFICAS
+
+
+ABBIATI, T. C. et al. Leishmaniose visceral canina: relato de caso. PUBVET, v. 13,
+n. 4, a307, p. 1-8, abr. 2019.
+
+ARAÚJO, Adriana C. S. de et al. Aspectos epidemiológicos e clínicos da
+leishmaniose visceral canina como questão de saúde pública. Revista JRG de
+Estudos Acadêmicos, v. 15, e152402, 2024.
+
+ARAÚJO, Daniela Pinheiro de; SANTOS, Glauco Jonas Lemos. Alterações renais e
+ortopédicas em um cão infectado naturalmente por Leishmania spp. Ciência Animal,
+Fortaleza, v. 34, n. 2, p. 134-143, jan./mar. 2023.
+
+ARTACHO, Nathália Spina. A leishmaniose no Brasil e o conflito ideológico:
+eutanásia ou tratamento. 2009. 57 f. Monografia (Graduação em Medicina
+Veterinária) – Centro Universitário das Faculdades Metropolitanas Unidas – UniFMU,
+São Paulo, 2009.
+
+AZEVEDO, Jaqueline dos Santos. Estudo retrospectivo de casos de leishmaniose
+visceral canina atendidos em um hospital veterinário de uma área endêmica para a
+doença. 2019. 70 f. Dissertação (Mestrado em Ciência Animal) – Universidade
+Estadual Paulista, Araçatuba, 2019.
+
+BRASILEISH. Diretrizes para o diagnóstico, estadiamento, tratamento e prevenção
+da leishmaniose canina. [S.l.]: Brasileish, 2019. 15 p.
+
+BRASILEISH. Diretrizes para o diagnóstico, estadiamento, tratamento e prevenção
+da leishmaniose canina na América Latina: edição 2025. Brasil: Grupo de Estudos
+em Leishmaniose Animal, 2025.
+
+BORGES, Daniela Cristina Silva; VIEIRA, Paulo Rufino Paulino; CARDOSO, Sandra
+Regina Afonso; PEREIRA, Saulo Gonçalves. Leishmaniose visceral canina (LVC):
+revisão integrativa da literatura sobre relatos de casos de tratamento com
+Miltefosina. Acta Farmacêutica Portuguesa, v. 14, n. 1, p. 18-29, 2025.
+
+CARLINI, Camila Caroline et al. Distribuição espacial e frequência da leishmaniose
+visceral canina no Nordeste brasileiro: uma revisão sistemática. Revista Sergipana
+de Saúde Pública, Aracaju, v. 2, n. 2, p. 36-63, 2023.
+
+CASTELETI, Aline Garcia. Eficácia da realização da eutanásia na prevalência de
+animais com leishmaniose visceral canina em regiões endêmicas. 2025. Trabalho de
+Conclusão de Residência – Universidade Estadual Paulista, Botucatu, 2025.
+                                                                                  34
+
+
+
+CONSELHO FEDERAL DE MEDICINA VETERINÁRIA (CFMV). Guia de bolso:
+leishmaniose visceral. 1. ed. Brasília, DF: CFMV, 2020.
+
+CONSELHO FEDERAL DE MEDICINA VETERINÁRIA; CONSELHO REGIONAL DE
+MEDICINA VETERINÁRIA DO ESTADO DE SÃO PAULO (CRMV-SP). Guia de
+bolso: leishmaniose visceral. 2. ed. São Paulo: CRMV-SP, 2020.
+
+CONTRERAS, Iris Krause et al. Sinais clínicos apresentados por cães positivos para
+leishmaniose visceral no município de Vassouras, Rio de Janeiro. PUBVET, v. 13, n.
+4, a302, p. 1-6, abr. 2019.
+
+COSTA, André Tetzl. Avaliação de biomarcadores preditivos da capacidade de cães
+com leishmaniose visceral atuarem como reservatório para transmissão do parasito
+aos flebotomíneos. 2024. 99 f. Tese (Doutorado em Parasitologia) – Universidade
+Federal de Minas Gerais, Belo Horizonte, 2024.
+
+FERNANDES, Maria Aparecida Dantas. Leishmaniose visceral canina:
+epidemiologia, desafios do diagnóstico e tratamento. 2024. Monografia (Graduação
+em Medicina Veterinária) – Universidade Federal Rural do Semi-Árido, Mossoró,
+2024.
+
+FIGUEIREDO, Maria Marta. Estudo histológico, imunológico e parasitológico do tubo
+gastrointestinal de cães infectados com Leishmania (Leishmania) infantum chagasi.
+2013. Tese (Doutorado em Patologia Geral) – Universidade Federal de Minas
+Gerais, Belo Horizonte, 2013.
+
+FREITAS, Adriana Lopes de et al. Leishmaniose visceral canina: revisão. PUBVET,
+v. 16, n. 10, a1245, p. 1-20, out. 2022.
+
+GOMES, Ricardo da Silva. Protocolos de tratamento de leishmaniose visceral canina
+(LVC): uma revisão de literatura. 2024. Trabalho de Conclusão de Curso –
+Universidade Federal da Paraíba, Areia, 2024.
+
+LAGES, Luciana Sousa. Levantamento epidemiológico dos casos de leishmaniose
+visceral no município de São Luís – MA no período de 2019 a 2020. 2022. Trabalho
+de Conclusão de Curso – Universidade Estadual do Maranhão, São Luís, 2022.
+
+LEAL-LIMA, Adam et al. Tríade canina na leishmaniose visceral: reservatório-vítima-
+sentinela. PUBVET, v. 15, n. 11, a952, p. 1-14, 2021.
+
+LIMA, Isadora dos Santos. Patologia da leishmaniose visceral canina: ênfase no
+significado da resposta inflamatória granulomatosa no fígado. 2017. 101 f. Tese
+(Doutorado) – Universidade Federal da Bahia; Fundação Oswaldo Cruz, Salvador,
+2017.
+                                                                                         35
+
+
+
+MARCONDES, Mary; ROSSI, Claudio Nazaretian. Leishmaniose visceral no Brasil.
+Brazilian Journal of Veterinary Research and Animal Science, São Paulo, v. 50, n. 5,
+p. 341-352, 2013.
+
+MELO EVANGELISTA, L. S. et al. Leishmaniose visceral: há possibilidade de
+transmissão sexual e vertical entre cães? Medicina Veterinária (UFRPE), v. 16, n. 2,
+p. 104–112, 2022.
+
+MERGEN, M. E.; SOUZA, M. M. Leishmaniose visceral canina: métodos
+diagnósticos e tratamento na atualidade – revisão de literatura. Revista JRG de
+Estudos Acadêmicos, v. 6, n. 13, p. 1024–1036, 2023.
+
+MOREIRA, E. A. Aspectos hematológicos de pacientes com leishmaniose visceral.
+São José do Rio Preto: Academia de Ciência e Tecnologia, 2012.
+
+MOTTA, Leonardo Marchetti; EBERT, Kaio Gutieres; BATISTA, Keila Zaniboni
+Siqueira. Diagnóstico imunológico e molecular da leishmaniose visceral canina:
+revisão. PUBVET, v. 15, n. 8, a886, p. 1-7, ago. 2021.
+
+OLIVEIRA, Dara Karen Freire de et al. Aspectos imunológicos das leishmanioses
+dermotrópicas e viscerotrópicas. Unimontes Científica, 2021.
+
+PIMENTA, K. da R. Leishmaniose visceral canina: revisão de literatura. 2022.
+Trabalho de Conclusão de Curso – Centro Universitário de Brasília, Brasília, 2022.
+
+RIOS, Letícia Correia et al. Leishmaniose visceral: histórico, agente etiológico, ciclo
+biológico, vetor, diagnóstico e tratamento. In: Tópicos nas Ciências da Saúde. Nova
+Xavantina: Editora Pantanal, 2022. p. 98–106.
+
+ROSA, Marília Gabriela Santos; VIEIRA, Paulo Rufino Paulino. Leishmaniose
+visceral canina: uma breve revisão integrativa da literatura com ênfase no
+diagnóstico. Scientia Generalis, v. 5, n. 2, p. 453–463, 2024.
+
+ROSAR, Amábilli de Souza. Estudo da eficácia do Milteforan® no tratamento da
+leishmaniose visceral canina na região da Grande Florianópolis, SC. 2022. 120 f.
+Dissertação (Mestrado) – Universidade Federal de Santa Catarina, Florianópolis,
+2022.
+
+SANTOS, L. de J. et al. Bases conceituais, clínicas e profiláticas da leishmaniose
+visceral canina. Revista JRG de Estudos Acadêmicos, v. 7, n. 15, e152403, 2024.
+
+SCHNEIDER, Marla et al. Presença de amastigotas de Leishmania sp. em sangue
+periférico de cão: relato de caso. Enciclopédia Biosfera, Goiânia, v. 16, n. 29, p. 1–
+12, 2019.
+                                                                                    36
+
+
+
+SILVA, Bianca Gomes da; NASCIMENTO, Jéssica Peçanha; SANTOS, Camila Maria
+dos; SANTOS, Judson Matias de Arruda dos; FERREIRA, Eduardo de Castro;
+AQUINO, Dina Regis Recaldes Rodrigues Argeropulos. Sinais clínicos neurológicos,
+associados à leishmaniose visceral canina, em área endêmica: relato de caso.
+Pubvet, Maringá, v. 14, n. 10, p. 1-5, 2020.
+
+
+
+SECRETARIA DE ESTADO DE SAÚDE DE MATO GROSSO DO SUL. Informe
+técnico em saúde única: leishmaniose visceral. Campo Grande, 2025.
+
+SOARES, Maria Eduarda Henrique da Silva. Leishmaniose visceral canina: aspectos
+clínicos, imunológicos e terapêuticos: uma revisão bibliográfica. 2023. 52 f. Trabalho
+de Conclusão de Curso – Universidade Federal de Pernambuco, Recife, 2023.
+
+VIEIRA, Vanessa Paulino da Cruz; FIGUEIREDO, Nathalia Mendes.
+LEISHMANIOSE VISCERAL CANINA: breve revisão e relatos de casos. Veterinária
+e Zootecnia, v. 28, p. 1-12, 2021.
+           37
+
+
+
+APÊNDICE
+38
+39
+          40
+
+
+
+ANEXOS
+
+Anexo1:
+           41
+
+
+
+Anexo 2:
+           42
+
+
+
+Anexo 3:
+           43
+
+
+
+Anexo 4:
+           44
+
+
+
+Anexo 5:
+           45
+
+
+
+Anexo 6:
+           46
+
+
+
+Anexo 7:
+           47
+
+
+
+Anexo 8:
+           48
+
+
+
+Anexo 9:
+            49
+
+
+
+Anexo 10:
+            50
+
+
+
+Anexo 11:
+            51
+
+
+
+Anexo 12:
+            52
+
+
+
+Anexo 13:
+            53
+
+
+
+Anexo 14:
+            54
+
+
+
+Anexo 15:
+

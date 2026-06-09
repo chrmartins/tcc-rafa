@@ -1,26 +1,175 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+  NoControle? Não — este é o tema do TCC "Leishmaniose Visceral Canina".
+  Paleta suave em tons pastéis, sem gradientes.
+*/
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --radius: 0.9rem;
+
+  /* Base */
+  --background: #fbfaf6;
+  --foreground: #3a4750;
+
+  --card: #ffffff;
+  --card-foreground: #3a4750;
+
+  --popover: #ffffff;
+  --popover-foreground: #3a4750;
+
+  /* Sage / verde-acinzentado (identidade veterinária) */
+  --primary: #6fa89c;
+  --primary-foreground: #ffffff;
+
+  /* Lavanda suave */
+  --secondary: #ece8f5;
+  --secondary-foreground: #5b5277;
+
+  --muted: #eef2ef;
+  --muted-foreground: #6b7a7e;
+
+  /* Coral / blush — usado em destaques clínicos */
+  --accent: #f4ddd7;
+  --accent-foreground: #9a5a4d;
+
+  --destructive: #d98b7d;
+  --destructive-foreground: #ffffff;
+
+  --border: #e6eae6;
+  --input: #e6eae6;
+  --ring: #6fa89c;
+
+  /* Tons pastéis auxiliares para gráficos, ícones e a linha do tempo */
+  --pastel-sage: #6fa89c;
+  --pastel-mint: #a9d6c8;
+  --pastel-blush: #f1c8bf;
+  --pastel-coral: #e7a597;
+  --pastel-sky: #aecadd;
+  --pastel-lavender: #cabfe3;
+  --pastel-butter: #f3e3b3;
+  --pastel-sand: #ead9c6;
 }
 
 @theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sage: var(--pastel-sage);
+  --color-mint: var(--pastel-mint);
+  --color-blush: var(--pastel-blush);
+  --color-coral: var(--pastel-coral);
+  --color-sky: var(--pastel-sky);
+  --color-lavender: var(--pastel-lavender);
+  --color-butter: var(--pastel-butter);
+  --color-sand: var(--pastel-sand);
+
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+
+  --animate-fade-up: fade-up 0.6s ease-out both;
+  --animate-accordion-down: accordion-down 0.25s ease-out;
+  --animate-accordion-up: accordion-up 0.25s ease-out;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tipografia de títulos com serifada elegante */
+h1,
+h2,
+h3,
+.font-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6ddd8;
+  border-radius: 9999px;
+  border: 2px solid var(--background);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c2cbc4;
+}
+
+/* Animação ao entrar na viewport */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
